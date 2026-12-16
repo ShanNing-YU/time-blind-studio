@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shanning-yu.github.io/time-blind-studio/sitemap.xml
